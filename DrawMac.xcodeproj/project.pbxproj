@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		014D1E5DAF9C08982D0AAD2C /* LottoFrequencyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F17C6B4DAA9EA32080F7940 /* LottoFrequencyView.swift */; };
+		14266AF35C137FEFE2EEA536 /* LottoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E0F004EA6A8474C0DCDC7CA /* LottoView.swift */; };
+		23A9C1D6DA1F6510357D8AAB /* BallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE933EA5831312AC6BA2196B /* BallView.swift */; };
+		23F3C6FC899314522FE846F7 /* GoldenPredictionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25AFF2D9A575A989438DD895 /* GoldenPredictionsView.swift */; };
+		28E67ACDB0F9FD96FD0A852F /* EuroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE9363A7922C7D3D27804199 /* EuroView.swift */; };
+		2EB0396C22B6EB22420BADCE /* EuroDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CBF55E5DE6436757DEA6883 /* EuroDataStore.swift */; };
+		40524C10650E26385464928E /* SavedPicksStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783B2AA35CFE59DF31EA4767 /* SavedPicksStore.swift */; };
+		49846FC6829D5CEB772951DD /* SavedPicksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 642CAA17C7C6562F25F6D03D /* SavedPicksView.swift */; };
+		553F6245C6B528A276947DEE /* LottoHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8EABEB238365152669BA88 /* LottoHistoryView.swift */; };
+		5D0DF9EA5B19FE7D46F6694C /* EuroDraw.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02519FC257607B55B4189980 /* EuroDraw.swift */; };
+		6237ABB3A5E620629BD97C97 /* TrackedPicksStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60C50E65F5DA83153118DBF2 /* TrackedPicksStore.swift */; };
+		64E7C9299CCDE90B1FCC2E29 /* EuroFrequencyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2CF1F057DED4364D1A605E /* EuroFrequencyView.swift */; };
+		6B4AA1266CBFA62A54404784 /* euromillions_history.csv in Resources */ = {isa = PBXBuildFile; fileRef = C5540A4FED3F8B27C96887B6 /* euromillions_history.csv */; };
+		7F8CA85C46C99F5F401DAF49 /* LottoDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F74FA386C00A97D39930C2 /* LottoDataStore.swift */; };
+		86D648AD28800EC4E96A6CFC /* LearnedExperienceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1E0509046FDEF7BD7C0994 /* LearnedExperienceView.swift */; };
+		8AA9C605AEEC83C76CBB1437 /* LottoGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B3790D712E86DD59C21D448 /* LottoGeneratorView.swift */; };
+		B5B3EA8CD595FCA52B0857F0 /* TrackedPick.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82BE6FB1AEE4E2DF96A4BDA6 /* TrackedPick.swift */; };
+		BA15F94709E90AE29264CD7E /* ResultsDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680EE788F2B90FFDCEDAE86D /* ResultsDownloader.swift */; };
+		BB65E8B1EBD8305797D025D7 /* SavedPick.swift in Sources */ = {isa = PBXBuildFile; fileRef = F425003DE767E382943DE917 /* SavedPick.swift */; };
+		BC58AC08BD171F9288A7427E /* LottoDraw.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1EA4AEC97FB5B8C85B3642A /* LottoDraw.swift */; };
+		BCC0D944E8A2E17B85EF7BA6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D3064B63BE0B6E0508E3449 /* ContentView.swift */; };
+		C5E5E43DAF161ADAE0B1F1C9 /* lotto_history.csv in Resources */ = {isa = PBXBuildFile; fileRef = 6B5299DB6ED1BA8F78836B50 /* lotto_history.csv */; };
+		C8DD81EE799B93E97B8DAD8A /* EuroHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29CE0991464E70626E3C581C /* EuroHistoryView.swift */; };
+		E224BB7054E3F291E7671A7C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 554A843A69D13DDA255473DE /* Assets.xcassets */; };
+		E64C84C58A208B814FEE87D6 /* DrawMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C68FDCBABD3A4DC33B860BAD /* DrawMacApp.swift */; };
+		E86C35579692A3DA0A6513A5 /* EuroGoldenPredictionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A540FF80DBE66ED79EC849F /* EuroGoldenPredictionsView.swift */; };
+		F9E7CC74693F04E909CD4CC8 /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D23A5B18B15BADE1B156230 /* AnalysisView.swift */; };
+		FBB0382B2481A805650E32FE /* EuroGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7FA840D4F1D72D9C1041C9 /* EuroGeneratorView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00D60C2DCBC38556A6D2D8FE /* DrawMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DrawMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		02519FC257607B55B4189980 /* EuroDraw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroDraw.swift; sourceTree = "<group>"; };
+		0CBF55E5DE6436757DEA6883 /* EuroDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroDataStore.swift; sourceTree = "<group>"; };
+		1F17C6B4DAA9EA32080F7940 /* LottoFrequencyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoFrequencyView.swift; sourceTree = "<group>"; };
+		25AFF2D9A575A989438DD895 /* GoldenPredictionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldenPredictionsView.swift; sourceTree = "<group>"; };
+		29CE0991464E70626E3C581C /* EuroHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroHistoryView.swift; sourceTree = "<group>"; };
+		2A540FF80DBE66ED79EC849F /* EuroGoldenPredictionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroGoldenPredictionsView.swift; sourceTree = "<group>"; };
+		2B3790D712E86DD59C21D448 /* LottoGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoGeneratorView.swift; sourceTree = "<group>"; };
+		35F74FA386C00A97D39930C2 /* LottoDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoDataStore.swift; sourceTree = "<group>"; };
+		380F574EFBA1E9F2E68AE6F7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4C8EABEB238365152669BA88 /* LottoHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoHistoryView.swift; sourceTree = "<group>"; };
+		4E0F004EA6A8474C0DCDC7CA /* LottoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoView.swift; sourceTree = "<group>"; };
+		554A843A69D13DDA255473DE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5C7FA840D4F1D72D9C1041C9 /* EuroGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroGeneratorView.swift; sourceTree = "<group>"; };
+		5D3064B63BE0B6E0508E3449 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		60C50E65F5DA83153118DBF2 /* TrackedPicksStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedPicksStore.swift; sourceTree = "<group>"; };
+		642CAA17C7C6562F25F6D03D /* SavedPicksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedPicksView.swift; sourceTree = "<group>"; };
+		680EE788F2B90FFDCEDAE86D /* ResultsDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsDownloader.swift; sourceTree = "<group>"; };
+		6B5299DB6ED1BA8F78836B50 /* lotto_history.csv */ = {isa = PBXFileReference; path = lotto_history.csv; sourceTree = "<group>"; };
+		783B2AA35CFE59DF31EA4767 /* SavedPicksStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedPicksStore.swift; sourceTree = "<group>"; };
+		82BE6FB1AEE4E2DF96A4BDA6 /* TrackedPick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackedPick.swift; sourceTree = "<group>"; };
+		9D23A5B18B15BADE1B156230 /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		B1EA4AEC97FB5B8C85B3642A /* LottoDraw.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottoDraw.swift; sourceTree = "<group>"; };
+		C5540A4FED3F8B27C96887B6 /* euromillions_history.csv */ = {isa = PBXFileReference; path = euromillions_history.csv; sourceTree = "<group>"; };
+		C68FDCBABD3A4DC33B860BAD /* DrawMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawMacApp.swift; sourceTree = "<group>"; };
+		CE1E0509046FDEF7BD7C0994 /* LearnedExperienceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnedExperienceView.swift; sourceTree = "<group>"; };
+		DA2CF1F057DED4364D1A605E /* EuroFrequencyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroFrequencyView.swift; sourceTree = "<group>"; };
+		F425003DE767E382943DE917 /* SavedPick.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedPick.swift; sourceTree = "<group>"; };
+		FE933EA5831312AC6BA2196B /* BallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallView.swift; sourceTree = "<group>"; };
+		FE9363A7922C7D3D27804199 /* EuroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EuroView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		53E777D9E6FDBF71273A53C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00D60C2DCBC38556A6D2D8FE /* DrawMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		619C54E6FD485D3559FF07E3 = {
+			isa = PBXGroup;
+			children = (
+				94924BF497B75E7324DB898C /* DrawMac */,
+				53E777D9E6FDBF71273A53C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		719CD9542F937DE5B90CFF3D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9D23A5B18B15BADE1B156230 /* AnalysisView.swift */,
+				FE933EA5831312AC6BA2196B /* BallView.swift */,
+				5D3064B63BE0B6E0508E3449 /* ContentView.swift */,
+				DA2CF1F057DED4364D1A605E /* EuroFrequencyView.swift */,
+				5C7FA840D4F1D72D9C1041C9 /* EuroGeneratorView.swift */,
+				2A540FF80DBE66ED79EC849F /* EuroGoldenPredictionsView.swift */,
+				29CE0991464E70626E3C581C /* EuroHistoryView.swift */,
+				FE9363A7922C7D3D27804199 /* EuroView.swift */,
+				25AFF2D9A575A989438DD895 /* GoldenPredictionsView.swift */,
+				CE1E0509046FDEF7BD7C0994 /* LearnedExperienceView.swift */,
+				1F17C6B4DAA9EA32080F7940 /* LottoFrequencyView.swift */,
+				2B3790D712E86DD59C21D448 /* LottoGeneratorView.swift */,
+				4C8EABEB238365152669BA88 /* LottoHistoryView.swift */,
+				4E0F004EA6A8474C0DCDC7CA /* LottoView.swift */,
+				642CAA17C7C6562F25F6D03D /* SavedPicksView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		89DE148B3BEBA5CC3914B4B2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				02519FC257607B55B4189980 /* EuroDraw.swift */,
+				B1EA4AEC97FB5B8C85B3642A /* LottoDraw.swift */,
+				F425003DE767E382943DE917 /* SavedPick.swift */,
+				82BE6FB1AEE4E2DF96A4BDA6 /* TrackedPick.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		94924BF497B75E7324DB898C /* DrawMac */ = {
+			isa = PBXGroup;
+			children = (
+				554A843A69D13DDA255473DE /* Assets.xcassets */,
+				C68FDCBABD3A4DC33B860BAD /* DrawMacApp.swift */,
+				C5540A4FED3F8B27C96887B6 /* euromillions_history.csv */,
+				380F574EFBA1E9F2E68AE6F7 /* Info.plist */,
+				6B5299DB6ED1BA8F78836B50 /* lotto_history.csv */,
+				89DE148B3BEBA5CC3914B4B2 /* Models */,
+				E7853731C7B4CDF51A78EA2E /* Services */,
+				719CD9542F937DE5B90CFF3D /* Views */,
+			);
+			path = DrawMac;
+			sourceTree = "<group>";
+		};
+		E7853731C7B4CDF51A78EA2E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0CBF55E5DE6436757DEA6883 /* EuroDataStore.swift */,
+				35F74FA386C00A97D39930C2 /* LottoDataStore.swift */,
+				680EE788F2B90FFDCEDAE86D /* ResultsDownloader.swift */,
+				783B2AA35CFE59DF31EA4767 /* SavedPicksStore.swift */,
+				60C50E65F5DA83153118DBF2 /* TrackedPicksStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		902C942489299FC6CA93521C /* DrawMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC06906E5A5111CA7E3A7D71 /* Build configuration list for PBXNativeTarget "DrawMac" */;
+			buildPhases = (
+				9A13E05D4A65B1EC93AF381A /* Sources */,
+				B2A342672B2F16D57947A2E1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DrawMac;
+			packageProductDependencies = (
+			);
+			productName = DrawMac;
+			productReference = 00D60C2DCBC38556A6D2D8FE /* DrawMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B7637C91B45628DDC48B2978 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					902C942489299FC6CA93521C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D3BCB80A4753A8D79F424992 /* Build configuration list for PBXProject "DrawMac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 619C54E6FD485D3559FF07E3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 53E777D9E6FDBF71273A53C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				902C942489299FC6CA93521C /* DrawMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2A342672B2F16D57947A2E1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E224BB7054E3F291E7671A7C /* Assets.xcassets in Resources */,
+				6B4AA1266CBFA62A54404784 /* euromillions_history.csv in Resources */,
+				C5E5E43DAF161ADAE0B1F1C9 /* lotto_history.csv in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9A13E05D4A65B1EC93AF381A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9E7CC74693F04E909CD4CC8 /* AnalysisView.swift in Sources */,
+				23A9C1D6DA1F6510357D8AAB /* BallView.swift in Sources */,
+				BCC0D944E8A2E17B85EF7BA6 /* ContentView.swift in Sources */,
+				E64C84C58A208B814FEE87D6 /* DrawMacApp.swift in Sources */,
+				2EB0396C22B6EB22420BADCE /* EuroDataStore.swift in Sources */,
+				5D0DF9EA5B19FE7D46F6694C /* EuroDraw.swift in Sources */,
+				64E7C9299CCDE90B1FCC2E29 /* EuroFrequencyView.swift in Sources */,
+				FBB0382B2481A805650E32FE /* EuroGeneratorView.swift in Sources */,
+				E86C35579692A3DA0A6513A5 /* EuroGoldenPredictionsView.swift in Sources */,
+				C8DD81EE799B93E97B8DAD8A /* EuroHistoryView.swift in Sources */,
+				28E67ACDB0F9FD96FD0A852F /* EuroView.swift in Sources */,
+				23F3C6FC899314522FE846F7 /* GoldenPredictionsView.swift in Sources */,
+				86D648AD28800EC4E96A6CFC /* LearnedExperienceView.swift in Sources */,
+				7F8CA85C46C99F5F401DAF49 /* LottoDataStore.swift in Sources */,
+				BC58AC08BD171F9288A7427E /* LottoDraw.swift in Sources */,
+				014D1E5DAF9C08982D0AAD2C /* LottoFrequencyView.swift in Sources */,
+				8AA9C605AEEC83C76CBB1437 /* LottoGeneratorView.swift in Sources */,
+				553F6245C6B528A276947DEE /* LottoHistoryView.swift in Sources */,
+				14266AF35C137FEFE2EEA536 /* LottoView.swift in Sources */,
+				BA15F94709E90AE29264CD7E /* ResultsDownloader.swift in Sources */,
+				BB65E8B1EBD8305797D025D7 /* SavedPick.swift in Sources */,
+				40524C10650E26385464928E /* SavedPicksStore.swift in Sources */,
+				49846FC6829D5CEB772951DD /* SavedPicksView.swift in Sources */,
+				B5B3EA8CD595FCA52B0857F0 /* TrackedPick.swift in Sources */,
+				6237ABB3A5E620629BD97C97 /* TrackedPicksStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0372A8A401AE38A30A6407F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = DrawMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jandraw.mac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3AC5C016F78DBF7B6CFCB2C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		CE735AD89272FBCD0750DF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		DF709AC4421EB4518E565942 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = DrawMac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jandraw.mac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC06906E5A5111CA7E3A7D71 /* Build configuration list for PBXNativeTarget "DrawMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0372A8A401AE38A30A6407F0 /* Debug */,
+				DF709AC4421EB4518E565942 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D3BCB80A4753A8D79F424992 /* Build configuration list for PBXProject "DrawMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE735AD89272FBCD0750DF61 /* Debug */,
+				3AC5C016F78DBF7B6CFCB2C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B7637C91B45628DDC48B2978 /* Project object */;
+}

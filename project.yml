@@ -1,0 +1,25 @@
+name: DrawMac
+options:
+  bundleIdPrefix: com.jandraw
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+
+targets:
+  DrawMac:
+    type: application
+    platform: macOS
+    sources:
+      - DrawMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jandraw.mac
+        INFOPLIST_FILE: DrawMac/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    info:
+      path: DrawMac/Info.plist
